@@ -50,9 +50,9 @@ cards:
             icon: mdi:map-marker-distance
             vertical: false
           - type: tile
-            entity: sensor.evolute_CAR_ID_HERE_satellites
-            name: GPS
-            icon: mdi:satellite-variant
+            entity: sensor.evolute_CAR_ID_HERE_signal_level
+            name: GSM-сигнал
+            icon: mdi:signal-cellular-3
             vertical: false
 
       # Центр: схема автомобиля сверху
@@ -84,10 +84,11 @@ cards:
               - type: image
                 image: /local/evolute/door-trunk-open.svg
                 style:
-                  top: 0
-                  left: 0
+                  top: 50%
+                  left: 50%
                   width: 100%
                   height: 100%
+                  transform: translate(-50%, -50%)
                   pointer-events: none
 
           # Водительская дверь открыта
@@ -99,10 +100,11 @@ cards:
               - type: image
                 image: /local/evolute/door-fl-open.svg
                 style:
-                  top: 0
-                  left: 0
+                  top: 50%
+                  left: 50%
                   width: 100%
                   height: 100%
+                  transform: translate(-50%, -50%)
                   pointer-events: none
 
           # Передняя пассажирская дверь открыта
@@ -114,10 +116,11 @@ cards:
               - type: image
                 image: /local/evolute/door-fr-open.svg
                 style:
-                  top: 0
-                  left: 0
+                  top: 50%
+                  left: 50%
                   width: 100%
                   height: 100%
+                  transform: translate(-50%, -50%)
                   pointer-events: none
 
           # Задняя левая дверь открыта
@@ -129,10 +132,11 @@ cards:
               - type: image
                 image: /local/evolute/door-rl-open.svg
                 style:
-                  top: 0
-                  left: 0
+                  top: 50%
+                  left: 50%
                   width: 100%
                   height: 100%
+                  transform: translate(-50%, -50%)
                   pointer-events: none
 
           # Задняя правая дверь открыта
@@ -144,10 +148,11 @@ cards:
               - type: image
                 image: /local/evolute/door-rr-open.svg
                 style:
-                  top: 0
-                  left: 0
+                  top: 50%
+                  left: 50%
                   width: 100%
                   height: 100%
+                  transform: translate(-50%, -50%)
                   pointer-events: none
 
           # Иконка замка (видна, когда закрыт)
@@ -216,9 +221,9 @@ cards:
             icon: mdi:counter
             vertical: false
           - type: tile
-            entity: sensor.evolute_CAR_ID_HERE_speed
-            name: Скорость
-            icon: mdi:speedometer
+            entity: binary_sensor.evolute_CAR_ID_HERE_moving
+            name: Движение
+            icon: mdi:car-speed-limiter
             vertical: false
           - type: tile
             entity: binary_sensor.evolute_CAR_ID_HERE_ignition
